@@ -88,7 +88,7 @@
 
 ---
 
-> **Notice:** This project was developed for a private company. All code, implementation details, and company-specific information are confidential and not included in this repository. This documentation provides an abstract overview of the system's architecture, engineering concepts, and design principles for portfolio and review purposes only.
+> **Notice:** This project was developed for a private company. All code, implementation details, and company-specific information are confidential and not included in this repository. This documentation provides an abstract overview of the system's architecture, engineering concepts, and design principles for portfolio and review purposes only. The architecture and data model shown here are generalized, and all sample records are illustrative — no client data is reproduced.
 
 ---
 
